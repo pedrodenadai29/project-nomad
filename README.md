@@ -1,3 +1,5 @@
+> **Fork notice:** Fork of [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad). Original authorship and license notices are preserved. See [ATTRIBUTION.md](ATTRIBUTION.md).
+
 <div align="center">
 <img src="admin/public/nomad-primary.svg" width="200" alt="Project NOMAD"/>
 
