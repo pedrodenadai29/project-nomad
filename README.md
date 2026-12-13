@@ -1,4 +1,6 @@
 > **Fork notice:** Fork of [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad). Original authorship and license notices are preserved. See [ATTRIBUTION.md](ATTRIBUTION.md).
+>
+> **Portfolio scope:** This fork is retained for study and reference, not as an independently maintained or production-validated distribution. Review upstream changes and dependency security advisories before installing or deploying it. Do not use real credentials or sensitive data in demonstrations.
 
 <div align="center">
 <img src="admin/public/nomad-primary.svg" width="200" alt="Project NOMAD"/>
